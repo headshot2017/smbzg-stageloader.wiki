@@ -54,3 +54,5 @@ The structure of a typical `background.json` is as follows:
 * `CustomCrater_Filter`: Whether to use bilinear filtering (true) or no filtering (false). Only used for the custom crater texture (crater.png).
 
 * `Disable_AirMovementRush`: Whether to not allow an Air Movement Rush to be started in this background. Can be true / false
+
+To check your JSON syntax, you can use a website like [JSON Lint](https://jsonlint.com/)
