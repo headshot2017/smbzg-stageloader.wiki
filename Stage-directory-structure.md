@@ -37,7 +37,7 @@ The background of a stage. You can have more than one background in a single sta
 * `loop.ogg`: Looping music track for this background. This file is optional - it can be left out.
 * `backgroundback.png`: Background "back". This image is drawn behind every other asset. Typically used for a sky or horizon.
 * `background_x.png`: Animated background sequence. Starts with `background_0.png` and cycles through `background_1.png`, `background_2.png` and so on, looping back to background_0. Can be used for a waterfall animation, for example. To make a static background, only `background_0.png` is needed.
-* `crater.png`: Crater sprite used after a Movement Rush ends. This file is optional - it can be left out. (currently unused)
+* `crater.png`: Crater sprite used after a Movement Rush ends. This file is optional - it can be left out.
 * `ground.png`: The default ground image.
 * `ground_blurred.png`: Blurred ground image used for the 'treadmill' ground effect, during certain events like Ground Movement Rushes, clashes, or a character's Full Stun Strike cinematic. This file is optional - it can be left out.
 * `background.json`: The JSON file for the background, containing parameters such as the sky color, background position offset, parallax scrolling values, etc. See the [background.json documentation](https://github.com/headshot2017/smbzg-stageloader/wiki/background.json-documentation) wiki page for more information
