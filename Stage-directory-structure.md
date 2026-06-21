@@ -12,9 +12,14 @@ A stage's directory structure:
                 │   └── default
                 │       ├── background.json
                 │       ├── background_0.png
-                │       ├── backgroundback.png
+                │       ├── background_1.png
+                │       └── background_blurred.png
+                │       ├── backgroundback_0.png
+                │       ├── backgroundback_1.png
+                │       └── backgroundback_blurred.png
                 │       ├── crater.png
-                │       └── ground.png
+                │       └── ground_0.png
+                │       └── ground_1.png
                 │       └── ground_blurred.png
                 └── sky
                     └── default
@@ -35,11 +40,13 @@ A stage's directory structure:
 The background of a stage. You can have more than one background in a single stage, and they're randomly chosen after an Air Movement Rush ends.
 * `start.ogg`: Startup music track for this background. This file is optional - it can be left out.
 * `loop.ogg`: Looping music track for this background. This file is optional - it can be left out.
-* `backgroundback.png`: Background "back". This image is drawn behind every other asset. Typically used for a sky or horizon.
+* `backgroundback_x.png`: Animated "background back" sequence. Starts with `backgroundback_0.png` and cycles through `backgroundback_1.png`, `backgroundback_2.png` and so on, looping back to backgroundback_0. This is drawn behind every other asset. Typically used for a sky or horizon. To make a static background back, only `backgroundback_0.png` is needed.
+* `backgroundback_blurred.png`: Blurred background-back image used for the 'treadmill' ground effect, during certain events like Ground Movement Rushes, clashes, or a character's Cinematic Rush. This file is optional - it can be left out.
 * `background_x.png`: Animated background sequence. Starts with `background_0.png` and cycles through `background_1.png`, `background_2.png` and so on, looping back to background_0. Can be used for a waterfall animation, for example. To make a static background, only `background_0.png` is needed.
+* `background_blurred.png`: Blurred background image used for the 'treadmill' ground effect, during certain events like Ground Movement Rushes, clashes, or a character's Cinematic Rush. This file is optional - it can be left out.
 * `crater.png`: Crater sprite used after a Movement Rush ends. This file is optional - it can be left out.
-* `ground.png`: The default ground image.
-* `ground_blurred.png`: Blurred ground image used for the 'treadmill' ground effect, during certain events like Ground Movement Rushes, clashes, or a character's Full Stun Strike cinematic. This file is optional - it can be left out.
+* `ground_x.png`: Animated ground sprite sequence. Starts with `ground_0.png` and cycles through `ground_1.png`, `ground_2.png` and so on, looping back to ground_0. To make a static ground, only `ground_0.png` is needed.
+* `ground_blurred.png`: Blurred ground image used for the 'treadmill' ground effect, during certain events like Ground Movement Rushes, clashes, or a character's Cinematic Rush. This file is optional - it can be left out.
 * `background.json`: The JSON file for the background, containing parameters such as the sky color, background position offset, parallax scrolling values, etc. See the [background.json documentation](https://github.com/headshot2017/smbzg-stageloader/wiki/background.json-documentation) wiki page for more information
 
 ## Sky directory
