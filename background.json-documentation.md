@@ -6,6 +6,7 @@ The structure of a typical `background.json` is as follows:
 {
 	"SkyColor": [32, 64, 32],
 
+	"BackgroundBack_AnimationSpeed": 0.1,
 	"BackgroundBack_Position": [0, 0],
 	"BackgroundBack_ParralaxSpeedX": 1,
 	"BackgroundBack_ParralaxSpeedY": 1,
@@ -14,11 +15,13 @@ The structure of a typical `background.json` is as follows:
 
 	"Background_AnimationSpeed": 0.12,
 	"Background_Position": [0, 0.79],
+	"Background_Spacing": 0,
 	"Background_ParralaxSpeedX": 0.8,
 	"Background_ParralaxSpeedY": 0,
 	"Background_TextureFilter": false,
 	"Background_PixelsPerUnit": 33,
 
+	"Ground_AnimationSpeed": 0.1,
 	"Ground_Position": [0, -5.4],
 	"Ground_TextureFilter": false,
 	"Ground_PixelsPerUnit": 31,
@@ -33,6 +36,7 @@ The structure of a typical `background.json` is as follows:
 
 * `SkyColor`: RGB color of the sky. Numbers between 0-255.
 
+* `BackgroundBack_AnimationSpeed`: Animation delay for the "background back" in seconds. Can be a decimal value, e.g. 0.12
 * `BackgroundBack_Position`: Position offset for the "background back".
 * `BackgroundBack_ParralaxSpeedX` / `BackgroundBack_ParralaxSpeedY`: Parallax scrolling effect values for the "background back". Typically, a decimal value between 0 and 1, although there is nothing stopping you from going past that range. A value of 1 makes the background not move at all, while a value of 0 makes it move at the same speed as the ground.
 * `BackgroundBack_TextureFilter`: Whether to use bilinear filtering (true) or no filtering (false).
@@ -40,10 +44,12 @@ The structure of a typical `background.json` is as follows:
 
 * `Background_AnimationSpeed`: Animation delay for the background in seconds. Can be a decimal value, e.g. 0.12
 * `Background_Position`: Position offset for the background.
+* `Background_Spacing`: X spacing between the looping background sprites. Defaults to 0. Can be a decimal value.
 * `Background_ParralaxSpeedX` / `Background_ParralaxSpeedY`: Parallax scrolling effect values for the background.
 * `Background_TextureFilter`: Whether to use bilinear filtering (true) or no filtering (false).
 * `Background_PixelsPerUnit`: A parameter in Unity, in this case used to set the image size scale. 100 pixels per unit is the default value. Smaller values make the image bigger. Must be above 0.
 
+* `Ground_AnimationSpeed`: Animation delay for the ground sprite in seconds. Can be a decimal value, e.g. 0.12
 * `Ground_Position`: Position offset for the ground.
 * `Ground_TextureFilter`: Whether to use bilinear filtering (true) or no filtering (false).
 * `Ground_PixelsPerUnit`: A parameter in Unity, in this case used to set the image size scale. 100 pixels per unit is the default value. Smaller values make the image bigger. Must be above 0.
