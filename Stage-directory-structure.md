@@ -6,6 +6,7 @@ A stage's directory structure:
     └── StreamingAssets
         └── Stages
             └── Stage Name
+                ├── thumbnail.png
                 ├── loop.ogg
                 ├── start.ogg
                 ├── backgrounds
@@ -31,6 +32,8 @@ A stage's directory structure:
 ***
 
 ## Root stage directory
+* `thumbnail.png`: Image file used as the thumbnail in the stage selection screen.
+  * To take a thumbnail of your custom stage, press F4 to hide the GUI, press F12 to open StageLoader Editor and click 'Toggle character sprites'. Then go fullscreen with Alt+Enter and take a screenshot. Resize the screenshot to 640x360 and save as thumbnail.png
 * `start.ogg`: The startup music track for the stage. This file is optional - it can be left out.
 * `loop.ogg`: The looping music track for the stage.
 * `backgrounds`: Folder containing all the backgrounds in the stage. 
