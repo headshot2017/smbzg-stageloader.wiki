@@ -1,6 +1,8 @@
 ***
 This file contains all the settings for a background.
 
+NOTE: For an easy way to edit these values, go to your custom stage in-game and press F12 to open the StageLoader Editor.
+
 The structure of a typical `background.json` is as follows:
 ```
 {
